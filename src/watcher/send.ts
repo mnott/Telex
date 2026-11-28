@@ -77,7 +77,7 @@ export async function watcherSendVoiceNote(
   const targetChatId = recipient ?? "me";
 
   // gramjs CustomFile for buffer uploads
-  const { CustomFile } = await import("telegram/client/uploads.js");
+  const { CustomFile } = await import("teleproto/client/uploads.js");
   const file = new CustomFile(
     "voice.ogg",
     audioBuffer.length,

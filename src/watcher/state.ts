@@ -37,7 +37,7 @@ export const adapterStats = {
 
 // ── Telegram-Specific State ──
 
-import type { TelegramClient } from "telegram";
+import type { TelegramClient } from "teleproto";
 import type { TelegramChat, WatcherStatus, ContactEntry, MessageHandler } from "./types.js";
 
 export let watcherClient: TelegramClient | null = null;

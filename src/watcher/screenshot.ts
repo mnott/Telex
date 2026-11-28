@@ -241,7 +241,7 @@ end tell`;
     }
 
     // Send as Telegram photo
-    const { CustomFile } = await import("telegram/client/uploads.js");
+    const { CustomFile } = await import("teleproto/client/uploads.js");
     const file = new CustomFile(
       "screenshot.png",
       buffer.length,

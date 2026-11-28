@@ -12,10 +12,10 @@ export function startTypingIndicator(chatId?: string): void {
     try {
       if (watcherClient && watcherStatus.connected) {
         await watcherClient.invoke(
-          new (await import("telegram/tl/index.js")).Api.messages.SetTyping({
+          new (await import("teleproto/tl/index.js")).Api.messages.SetTyping({
             peer: target,
             action: new (
-              await import("telegram/tl/index.js")
+              await import("teleproto/tl/index.js")
             ).Api.SendMessageTypingAction(),
           }),
         );

@@ -7,7 +7,7 @@ import {
 } from "node:fs";
 import { join } from "node:path";
 import { tmpdir } from "node:os";
-import type { Api } from "telegram/tl/index.js";
+import type { Api } from "teleproto/tl/index.js";
 import { watcherClient } from "./state.js";
 import { log } from "./log.js";
 

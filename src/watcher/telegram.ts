@@ -1,8 +1,8 @@
-import { TelegramClient } from "telegram";
-import { StringSession } from "telegram/sessions/index.js";
-import { NewMessage, type NewMessageEvent } from "telegram/events/index.js";
-import { Api } from "telegram/tl/index.js";
-import { CustomFile } from "telegram/client/uploads.js";
+import { TelegramClient } from "teleproto";
+import { StringSession } from "teleproto/sessions/index.js";
+import { NewMessage, type NewMessageEvent } from "teleproto/events/index.js";
+import { Api } from "teleproto/tl/index.js";
+import { CustomFile } from "teleproto/client/uploads.js";
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 import { homedir } from "node:os";
